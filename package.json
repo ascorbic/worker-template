@@ -9,24 +9,25 @@
 	"type": "module",
 	"scripts": {
 		"postinstall": "cf workers types",
-		"dev": "vp dev",
-		"build": "vp build",
-		"deploy": "vp build && cf deploy --prebuilt",
+		"dev": "cf dev",
+		"build": "cf build",
+		"deploy": "cf deploy",
 		"types": "cf workers types",
 		"test": "vp test",
 		"check": "vp check",
 		"fix": "vp check --fix"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "2.0.0-beta.sha-91c870c02",
-		"@types/node": "^26.6.4",
-		"cf": "1.0.0-beta.14",
-		"miniflare": "5.20261006.1-alpha",
+		"@cloudflare/vite-plugin": "2.0.0-rc.9",
+		"@cloudflare/vitest-plugin": "^1.10.3",
+		"cf": "1.0.0-rc.7",
 		"typescript": "^7.0.2",
-		"vite-plus": "^1.1.0"
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
+		"vite-plus": "^1.9.0",
+		"vitest": "5.1.2"
 	},
 	"engines": {
-		"node": ">=22"
+		"node": "^22.23.0 || ^24.22.0 || ^26.12.0"
 	},
-	"packageManager": "pnpm@10.33.4"
+	"packageManager": "pnpm@12.26.0"
 }
